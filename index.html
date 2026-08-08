@@ -67,15 +67,76 @@
 
 <section id="contact" class="section contact">
   <div><p class="eyebrow">START YOUR PROJECT</p><h2>Request a quote.</h2><p class="lead">Tell us about your vehicle and what you want installed. This form opens your email app with the details filled in.</p></div>
-  <form action="mailto:YOUR-EMAIL-HERE@example.com" method="post" enctype="text/plain">
-    <label>Name<input name="Name" required></label>
-    <label>Phone<input name="Phone" type="tel" required></label>
-    <label>Email<input name="Email" type="email"></label>
-    <label>Vehicle (year / make / model)<input name="Vehicle" placeholder="2026 Ford F-250"></label>
-    <label>What do you need installed?<textarea name="Project" rows="5" placeholder="Amber lightbar, grille lights, work lights, switch panel..."></textarea></label>
-    <label>Photos / additional details<textarea name="Details" rows="4"></textarea></label>
-    <button class="btn primary" type="submit">Start Quote Request</button>
-  </form>
+  <form action="https://api.web3forms.com/submit" method="POST">
+
+  <!-- Web3Forms Access Key -->
+  <input type="hidden" name="access_key" value="5b26b1f7-15c4-49a4-9cce-d53b683bf864">
+
+  <!-- Email subject -->
+  <input type="hidden" name="subject" value="New VT Upfit Quote Request">
+
+  <!-- Customer Information -->
+  <label for="name">Name</label>
+  <input
+    type="text"
+    id="name"
+    name="name"
+    placeholder="Your Name"
+    required
+  >
+
+  <label for="email">Email</label>
+  <input
+    type="email"
+    id="email"
+    name="email"
+    placeholder="Your Email"
+    required
+  >
+
+  <label for="phone">Phone</label>
+  <input
+    type="tel"
+    id="phone"
+    name="phone"
+    placeholder="Your Phone Number"
+  >
+
+  <!-- Vehicle Information -->
+  <label for="vehicle">Vehicle</label>
+  <input
+    type="text"
+    id="vehicle"
+    name="vehicle"
+    placeholder="Year, Make & Model"
+    required
+  >
+
+  <!-- Service -->
+  <label for="service">Service Requested</label>
+  <select id="service" name="service" required>
+    <option value="">Select a service</option>
+    <option value="Emergency Lighting">Emergency Lighting</option>
+    <option value="Utility Lighting">Utility Lighting</option>
+    <option value="Warning Lights">Warning Lights</option>
+    <option value="Lighting Installation">Lighting Installation</option>
+    <option value="Other">Other</option>
+  </select>
+
+  <!-- Additional Information -->
+  <label for="message">Tell us about your project</label>
+  <textarea
+    id="message"
+    name="message"
+    rows="6"
+    placeholder="Tell us what you'd like installed..."
+    required
+  ></textarea>
+
+  <!-- Submit -->
+  <button type="submit">Request a Quote</button>
+
+</form>
 </section>
 
 <section class="legal"><strong>Lighting & legal compliance</strong><p>VT Upfit installs equipment according to the intended vehicle/application. Customers are responsible for ensuring that their vehicle and use comply with applicable Vermont and federal laws. Restricted emergency warning colors and equipment may require authorization or permits and are not installed for unauthorized use.</p></section>

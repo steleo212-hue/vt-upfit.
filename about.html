@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About | VT Upfit</title>
+
+    <meta name="description" content="Learn more about VT Upfit and its founder, Soren Stelma-Leonard, providing mobile vehicle lighting and equipment installation services throughout Vermont.">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f5f5;
+            color: #1a1a1a;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #111;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid #f2c300;
+        }
+
+        .logo {
+            font-size: 1.7rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: #f2c300;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #f2c300;
+        }
+
+        .hero {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #f2c300;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: auto;
+            font-size: 1.15rem;
+            color: #ddd;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 70px 25px;
+        }
+
+        .section {
+            background: white;
+            padding: 45px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+        }
+
+        .section h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #111;
+            border-left: 5px solid #f2c300;
+            padding-left: 15px;
+        }
+
+        .section p {
+            margin-bottom: 18px;
+            font-size: 1.05rem;
+            color: #444;
+        }
+
+        .highlight {
+            background: #111;
+            color: white;
+            padding: 35px;
+            border-radius: 10px;
+            margin-top: 25px;
+        }
+
+        .highlight h3 {
+            color: #f2c300;
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+
+        .highlight p {
+            color: #ddd;
+        }
+
+        .phone-box {
+            margin-top: 25px;
+            padding: 25px;
+            background: #f7f7f7;
+            border-left: 5px solid #f2c300;
+            border-radius: 6px;
+        }
+
+        .phone-box h3 {
+            margin-bottom: 8px;
+        }
+
+        .phone-box a {
+            color: #111;
+            font-size: 1.3rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .phone-box a:hover {
+            color: #b08d00;
+        }
+
+        .values {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .value {
+            padding: 25px;
+            background: #f7f7f7;
+            border-radius: 8px;
+            border-top: 4px solid #f2c300;
+        }
+
+        .value h3 {
+            margin-bottom: 10px;
+        }
+
+        .cta {
+            text-align: center;
+            background: #f2c300;
+            padding: 55px 25px;
+        }
+
+        .cta h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #111;
+            color: white;
+            padding: 13px 28px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 5px;
+        }
+
+        .button:hover {
+            background: #333;
+        }
+
+        .phone-button {
+            display: inline-block;
+            background: white;
+            color: #111;
+            padding: 13px 28px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 5px;
+        }
+
+        .phone-button:hover {
+            background: #eee;
+        }
+
+        footer {
+            background: #111;
+            color: #aaa;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9rem;
+        }
+
+        footer span {
+            color: #f2c300;
+        }
+
+        footer a {
+            color: #aaa;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #f2c300;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+
+            .section {
+                padding: 30px 22px;
+            }
+
+            .values {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">VT <span>UPFIT</span></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="about.html">About</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>About <span>VT Upfit</span></h1>
+
+    <p>
+        Mobile vehicle lighting and equipment installation services
+        based in Vermont.
+    </p>
+</section>
+
+<main class="container">
+
+    <section class="section">
+        <h2>About VT Upfit</h2>
+
+        <p>
+            VT Upfit was started by <strong>Soren Stelma-Leonard</strong>,
+            a Vermont-based installer focused on providing convenient,
+            mobile vehicle lighting and equipment installation services.
+        </p>
+
+        <p>
+            Based in Westfield, Vermont, VT Upfit is built around a simple
+            idea: provide practical installation services that customers
+            can access without having to bring their vehicle to a large
+            shop.
+        </p>
+
+        <p>
+            As a growing business, VT Upfit is continuing to develop its
+            capabilities, experience, and range of services while
+            maintaining a focus on careful workmanship and professional
+            customer service.
+        </p>
+
+        <div class="phone-box">
+            <h3>Have a question?</h3>
+
+            <a href="tel:+18026243955">
+                (802) 624-3955
+            </a>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>About Soren</h2>
+
+        <p>
+            VT Upfit was founded by <strong>Soren Stelma-Leonard</strong>,
+            who is based in Westfield, Vermont.
+        </p>
+
+        <p>
+            Soren has developed hands-on experience with vehicle equipment
+            and lighting installations and has built VT Upfit as a way to
+            provide mobile installation services to customers throughout
+            the area.
+        </p>
+
+        <p>
+            While VT Upfit is a young and growing business, Soren brings
+            practical skills, attention to detail, and a willingness to
+            continue learning and improving with every installation.
+        </p>
+
+        <div class="highlight">
+            <h3>Growing Experience. Practical Service.</h3>
+
+            <p>
+                VT Upfit is focused on building a reputation through
+                quality work, straightforward communication, and
+                dependable service.
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>What We Value</h2>
+
+        <div class="values">
+
+            <div class="value">
+                <h3>Quality</h3>
+
+                <p>
+                    Taking the time to complete installations carefully
+                    and with attention to detail.
+                </p>
+            </div>
+
+            <div class="value">
+                <h3>Convenience</h3>
+
+                <p>
+                    Providing mobile services that make vehicle
+                    installations easier for customers.
+                </p>
+            </div>
+
+            <div class="value">
+                <h3>Growth</h3>
+
+                <p>
+                    Continuously improving skills, expanding services,
+                    and building experience with every project.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<section class="cta">
+    <h2>Have a Project in Mind?</h2>
+
+    <p>
+        Get in touch with VT Upfit to discuss your vehicle and
+        installation needs.
+    </p>
+
+    <a href="index.html#contact" class="button">
+        Request a Quote
+    </a>
+
+    <a href="tel:+18026243955" class="phone-button">
+        Call (802) 624-3955
+    </a>
+</section>
+
+<footer>
+    <p>
+        © 2026 <span>VT Upfit</span>. All rights reserved.
+    </p>
+
+    <p>
+        Vermont Mobile Vehicle Upfitting & Installation
+    </p>
+
+    <p>
+        <a href="tel:+18026243955">(802) 624-3955</a>
+    </p>
+</footer>
+
+</body>
+</html>
